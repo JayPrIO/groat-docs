@@ -1,0 +1,11 @@
+{{ define "main" }}
+<main id="main" class="home">
+  {{ .Content }}
+  {{ range site.Sections.ByWeight }}
+  <section>
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    {{ partial "list.html" .RegularPages.ByWeight }}
+  </section>
+  {{ end }}
+</main>
+{{ end }}

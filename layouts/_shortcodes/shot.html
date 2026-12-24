@@ -1,0 +1,4 @@
+{{- $img := resources.Get (printf "shots/%s.png" (.Get "name")) -}}
+{{- if not $img }}{{ errorf "%s: no picture called %q" .Page.File.Path (.Get "name") }}{{ end -}}
+{{- $big := $img.Process "webp q84" -}}{{- $small := $img.Resize "900x webp q82" -}}
+<figure class="shot"><a href="{{ $big.RelPermalink }}"><img src="{{ $small.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $big.RelPermalink }} {{ $big.Width }}w" sizes="(max-width: 900px) 94vw, 960px" width="{{ $big.Width }}" height="{{ $big.Height }}" alt="{{ .Get "alt" }}" loading="lazy" decoding="async"></a>{{ with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>

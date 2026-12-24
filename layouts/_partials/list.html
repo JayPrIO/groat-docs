@@ -1,0 +1,5 @@
+<ul class="list">
+  {{- range . }}
+  <li><a href="{{ .RelPermalink }}"><b>{{ .Title }}</b>{{ with .Params.code }}<code>{{ . }}</code>{{ end }}<span>{{ .Description }}</span></a></li>
+  {{- end }}
+</ul>

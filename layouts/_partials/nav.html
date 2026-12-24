@@ -1,0 +1,12 @@
+{{- $here := . -}}
+<ul class="tree">
+  {{- range site.Sections.ByWeight }}
+  <li><a class="group" href="{{ .RelPermalink }}"{{ if eq . $here }} aria-current="page"{{ end }}>{{ .LinkTitle }}</a>
+    <ul>
+      {{- range .RegularPages.ByWeight }}
+      <li><a href="{{ .RelPermalink }}"{{ if eq . $here }} aria-current="page"{{ end }}>{{ .LinkTitle }}{{ with .Params.code }}<code>{{ . }}</code>{{ end }}</a></li>
+      {{- end }}
+    </ul>
+  </li>
+  {{- end }}
+</ul>

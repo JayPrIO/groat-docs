@@ -1,0 +1,20 @@
+{{ define "main" }}
+<div class="shell">
+  <aside class="side"><details class="menu"><summary>All pages</summary>{{ partial "nav.html" . }}</details></aside>
+  <main id="main">
+    <article>
+      <header class="title"><h1>{{ .Title }}</h1>{{ with .Params.code }}<code title="Type this in the app's command line">{{ . }}</code>{{ end }}</header>
+      {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+      {{ .Content }}
+    </article>
+    <nav class="turn" aria-label="Previous and next page">
+      {{- $pages := slice -}}
+      {{- range site.Sections.ByWeight }}{{ $pages = $pages | append .RegularPages.ByWeight }}{{ end -}}
+      {{- $at := -1 -}}{{- range $i, $p := $pages }}{{ if eq $p $ }}{{ $at = $i }}{{ end }}{{ end -}}
+      {{- if gt $at 0 }}{{ with index $pages (sub $at 1) }}<a rel="prev" href="{{ .RelPermalink }}"><small>Previous</small>{{ .Title }}</a>{{ end }}{{ end -}}
+      {{- if lt (add $at 1) (len $pages) }}{{ with index $pages (add $at 1) }}<a rel="next" href="{{ .RelPermalink }}"><small>Next</small>{{ .Title }}</a>{{ end }}{{ end -}}
+    </nav>
+  </main>
+  {{ if gt (len .Fragments.Headings) 0 }}<aside class="toc" aria-label="On this page"><p>On this page</p>{{ .TableOfContents }}</aside>{{ end }}
+</div>
+{{ end }}

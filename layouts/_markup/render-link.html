@@ -1,0 +1,10 @@
+{{- $u := urls.Parse .Destination -}}
+{{- if $u.IsAbs -}}
+<a href="{{ .Destination | safeURL }}">{{ .Text }}</a>
+{{- else if not $u.Path -}}
+<a href="{{ .Destination | safeURL }}">{{ .Text }}</a>
+{{- else -}}
+  {{- with .Page.GetPage $u.Path -}}
+<a href="{{ .RelPermalink }}{{ with $u.Fragment }}#{{ . }}{{ end }}">{{ $.Text }}</a>
+  {{- else -}}{{- errorf "%s links to %q, which does not exist" .Page.File.Path .Destination -}}{{- end -}}
+{{- end -}}

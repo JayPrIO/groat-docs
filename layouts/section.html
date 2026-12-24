@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="shell">
+  <aside class="side"><details class="menu"><summary>All pages</summary>{{ partial "nav.html" . }}</details></aside>
+  <main id="main">
+    <article>
+      <header class="title"><h1>{{ .Title }}</h1></header>
+      {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+      {{ .Content }}
+      {{ partial "list.html" .RegularPages.ByWeight }}
+    </article>
+  </main>
+</div>
+{{ end }}

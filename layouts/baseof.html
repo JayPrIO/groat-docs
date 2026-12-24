@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale | default "en" }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}Groat: a market terminal for the Mac{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ .Description | default site.Params.description }}">
+  <meta name="theme-color" content="#050606">
+  <meta name="color-scheme" content="dark">
+  {{- if ne .Kind "404" }}
+  <link rel="canonical" href="{{ site.Params.canonical }}{{ strings.TrimPrefix "/" (strings.TrimPrefix (urls.Parse site.BaseURL).Path .RelPermalink) }}">
+  {{- end }}
+  <meta property="og:title" content="{{ .Title }}">
+  <meta property="og:description" content="{{ .Description | default site.Params.description }}">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="{{ "icon.svg" | relURL }}" type="image/svg+xml">
+  {{- with resources.Get "css/site.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+  {{- end }}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  {{ partial "top.html" . }}
+  {{ block "main" . }}{{ end }}
+  {{ partial "foot.html" . }}
+  {{ partial "search.html" . }}
+</body>
+</html>

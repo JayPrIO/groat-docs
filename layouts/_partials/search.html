@@ -1,0 +1,15 @@
+{{- $list := slice -}}
+{{- range where site.Pages "Kind" "in" (slice "page" "section") -}}
+  {{- $section := "" -}}
+  {{- with .Parent }}{{ if not .IsHome }}{{ $section = .LinkTitle }}{{ end }}{{ end -}}
+  {{- $list = $list | append (dict "t" .Title "u" .RelPermalink "s" $section "d" .Description "x" (.Plain | htmlUnescape | replaceRE `\s#\s` " ")) -}}
+{{- end -}}
+{{- $index := $list | jsonify | resources.FromString "search.json" | fingerprint -}}
+<dialog class="search" aria-label="Search the docs" data-index="{{ $index.RelPermalink }}">
+  <input type="search" placeholder="Search, for example “liquidations”" aria-label="Search the docs" autocomplete="off" spellcheck="false">
+  <ol></ol>
+  <p class="none" role="status"></p>
+</dialog>
+{{- with resources.Get "js/search.js" | minify | fingerprint }}
+<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+{{- end }}
