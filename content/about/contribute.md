@@ -40,6 +40,8 @@ GitHub compiles, tests and analyses every branch. Some also publish a version:
 | `canary` | `1.2.3-canary.N` |
 | Any other branch | Nothing is published |
 
+A push to a branch publishes nothing if the app itself did not change, for example when only the README did.
+
 Homebrew looks for new betas and stable versions every hour.
 
 ## The three repositories
