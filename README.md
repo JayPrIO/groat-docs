@@ -6,7 +6,7 @@ The documentation site for [Groat](https://github.com/JayPrIO/groat-app), built 
 
 Each page is a Markdown file in `content`. The folder is its section and `weight` sets the order.
 
-    scripts/hugo.sh server      # live preview at http://localhost:1313/groat-docs/
+    scripts/hugo.sh server      # live preview at http://localhost:1313/
     scripts/build.sh            # builds for GitHub Pages and checks every link
     scripts/build.sh cloudflare
 
