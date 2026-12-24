@@ -2,6 +2,7 @@
 """Checks a built site: every internal link, anchor, picture, script and style must exist, and every page needs the basics.
 usage: scripts/check.py public https://groat.docs.jaypr.io/"""
 import sys
+import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlparse
@@ -54,5 +55,14 @@ for file, page in pages.items():
             bad.append(f"{name}: {ref} does not exist")
         elif url.fragment and target in pages and unquote(url.fragment) not in pages[target].ids:
             bad.append(f"{name}: {ref} has no such section")
-print("\n".join(bad) or f"{len(pages)} pages and {links} links are fine")
+
+# The sitemap must list every page, and the feed only real ones. The feed always uses the main address.
+where = {urljoin(base, str(f.relative_to(root)).removesuffix("index.html")) for f in pages if f.name == "index.html"}
+listed = {u.text: u for u in ET.parse(root / "sitemap.xml").iter() if u.tag.endswith("}loc")}
+bad += [f"sitemap.xml: {u} is missing" for u in where - set(listed)] + [f"sitemap.xml: {u} does not exist" for u in set(listed) - where]
+items = ET.parse(root / "feed.xml").findall("channel/item")
+main = ET.parse(root / "feed.xml").findtext("channel/link")
+bad += [f"feed.xml: {i.findtext('link')} does not exist" for i in items if urljoin(base, i.findtext("link").removeprefix(main)) not in where]
+bad += [f"feed.xml: {i.findtext('title')} has no date" for i in items if not i.findtext("pubDate")] + ([] if items else ["feed.xml: is empty"])
+print("\n".join(bad) or f"{len(pages)} pages and {links} links are fine, {len(listed)} pages in the sitemap, {len(items)} in the feed")
 sys.exit(bool(bad) or len(pages) < 10)

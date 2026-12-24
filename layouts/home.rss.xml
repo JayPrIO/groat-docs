@@ -1,0 +1,24 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+{{- $main := site.Params.canonical }}{{ $root := (urls.Parse site.BaseURL).Path }}
+{{- $pages := first 20 (site.RegularPages.ByLastmod.Reverse) }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.Title }}: recently updated pages</title>
+    <link>{{ $main }}</link>
+    <description>{{ site.Params.description }}</description>
+    <language>en</language>
+    <copyright>Copyright 2026 Jay Prajapati</copyright>
+    <lastBuildDate>{{ (index $pages 0).Lastmod.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>
+    <atom:link href="{{ $main }}feed.xml" rel="self" type="application/rss+xml"/>
+    {{- range $pages }}
+    {{- $url := printf "%s%s" $main (strings.TrimPrefix $root .RelPermalink) }}
+    <item>
+      <title>{{ .Title }}</title>
+      <link>{{ $url }}</link>
+      <guid isPermaLink="false">{{ $url }}#{{ .Lastmod.Unix }}</guid>
+      <pubDate>{{ .Lastmod.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+      <description>{{ .Description }}</description>
+    </item>
+    {{- end }}
+  </channel>
+</rss>

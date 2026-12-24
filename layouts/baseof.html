@@ -13,6 +13,9 @@
   <meta property="og:title" content="{{ .Title }}">
   <meta property="og:description" content="{{ .Description | default site.Params.description }}">
   <meta property="og:type" content="website">
+  {{- with site.Home.OutputFormats.Get "rss" }}
+  <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}: recently updated pages" href="{{ .RelPermalink }}">
+  {{- end }}
   <link rel="icon" href="{{ "icon.svg" | relURL }}" type="image/svg+xml">
   {{- with resources.Get "css/site.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">

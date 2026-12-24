@@ -16,6 +16,10 @@ Hugo is fetched into `.tools` on first use. Nothing else needs installing.
 - Add a picture by putting a PNG in `assets/shots` and writing `{{< shot name="markets" alt="What it shows" >}}`. To take new ones, run the app with `GROAT_SHOTS` set to an empty folder. Set `GROAT_HOME` too, so your own data stays out of them.
 - Boxes start with `> [!NOTE]` or `> [!WARNING]`.
 
+## Search engines and feeds
+
+`sitemap.xml` lists every page and `feed.xml` the 20 changed most recently. Both are built automatically, with dates from the Git history.
+
 ## Publish
 
 Every branch is built and checked. `main` is published to two environments:
