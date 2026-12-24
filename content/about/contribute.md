@@ -30,7 +30,7 @@ This compares the app's calculations with saved reference results and needs no i
 
 ## Releases
 
-GitHub compiles, tests and analyses every branch. Some also publish a version:
+GitHub analyses every branch, and compiles and tests those that change the app or how it is built. Some also publish a version:
 
 | Push to | Version |
 |---|---|
