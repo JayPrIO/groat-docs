@@ -1,5 +1,5 @@
 ---
 title: About
-description: Why the app exists, what it is built from, and how to work on it.
+description: Why the app exists, what it is built from, and how to build it.
 weight: 6
 ---

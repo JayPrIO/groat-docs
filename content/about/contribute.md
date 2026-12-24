@@ -1,6 +1,6 @@
 ---
-title: Build and contribute
-linkTitle: Contribute
+title: Build and give feedback
+linkTitle: Build and feedback
 description: Build the app from source, run its tests, and see how releases are made.
 weight: 3
 ---
@@ -50,4 +50,6 @@ Homebrew looks for new betas and stable versions every hour.
 | [homebrew-groat](https://github.com/JayPrIO/homebrew-groat) | The Homebrew files |
 | [groat-docs](https://github.com/JayPrIO/groat-docs) | These pages |
 
-Found a mistake here? Each page is a Markdown file in `content`.
+## Problems and ideas
+
+[Open an issue](https://github.com/JayPrIO/groat-app/issues) for the app, or [one for these pages](https://github.com/JayPrIO/groat-docs/issues). Please do not send code changes without asking first: the [licence](/about/credits) does not allow changing the code.

@@ -33,3 +33,7 @@ Every branch is built and checked. `main` is published to two environments:
 4. Under **Secrets and variables, Actions, Variables**, add `CLOUDFLARE_PROJECT` with the project's name. Until then, that job is skipped.
 
 If the address is not `groat-docs.pages.dev`, or you use your own domain, add the variable `CLOUDFLARE_URL`. `PAGES_URL` does the same for GitHub. Search engines are pointed at `canonical` in `hugo.toml`, so change that too if the main address changes.
+
+## Licence
+
+Copyright (c) 2026 Jay Prajapati. See [LICENSE](LICENSE).

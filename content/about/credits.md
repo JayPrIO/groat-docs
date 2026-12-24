@@ -4,7 +4,15 @@ linkTitle: Credits
 description: The open source work inside the app, and the terms for the data.
 weight: 2
 ---
-Groat's own code is under the MIT licence.
+Groat is copyright © 2026 Jay Prajapati, under the [PolyForm Strict License with extra permissions](https://github.com/JayPrIO/groat-app/blob/main/LICENSE). In short:
+
+| You may | You may not |
+|---|---|
+| Use the app for noncommercial purposes, including your own investments | Use it in a business without a separate licence |
+| Read the code and build your own copy from it | Change the code, or build new work from it |
+| Make and share separate extensions that contain none of its code | Share copies of the app or its code |
+
+This is a summary. The licence itself is what counts.
 
 ## Inside the app
 

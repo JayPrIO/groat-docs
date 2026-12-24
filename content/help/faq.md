@@ -6,7 +6,11 @@ weight: 2
 ---
 ### Is it really free?
 
-Yes. The code is open source under the MIT licence. You only pay if you choose a cloud AI model, and then you pay that company.
+Yes, for noncommercial use, which includes following your own investments. You only pay if you choose a cloud AI model, and then you pay that company.
+
+### Is it open source?
+
+Not quite. Anyone can read the code, but the licence does not allow changing it or sharing copies. You may make separate extensions for it. See [Credits and licences](/about/credits).
 
 ### Can it trade for me?
 
@@ -18,7 +22,7 @@ No. It borrows the look of a classic trading terminal and nothing else. It does 
 
 ### Can I use it at work, or sell something built on it?
 
-The code allows it. The data does not come with the same freedom: Yahoo Finance's feeds and others are for personal use under their own terms. For commercial use, arrange licensed data first.
+Not without a separate licence from the copyright owner. You would also need licensed data: Yahoo Finance's feeds and others are for personal use under their own terms.
 
 ### Does it work on Intel Macs, Windows or iPhone?
 
@@ -42,7 +46,7 @@ You cannot, for now. As a workaround, save a [screen](/using/screener) that a st
 
 ### Can I change the paper bot's rules?
 
-Not in the app. The code is open, so you can change your own copy.
+No. They are fixed, so its results can be compared with the two-year test.
 
 ### Who writes the reports?
 
