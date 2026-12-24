@@ -1,6 +1,6 @@
 # Groat docs
 
-The documentation site for [Groat](https://github.com/JayPrIO/groat-app), built with [Hugo](https://gohugo.io) and published to GitHub Pages and Cloudflare Pages.
+The documentation site for [Groat Terminal](https://github.com/JayPrIO/groat-app), built with [Hugo](https://gohugo.io) and published to GitHub Pages and Cloudflare Pages.
 
 ## Write
 

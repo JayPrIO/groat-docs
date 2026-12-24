@@ -4,7 +4,7 @@ linkTitle: Credits
 description: The open source work inside the app, and the terms for the data.
 weight: 2
 ---
-Groat is copyright © 2026 Jay Prajapati, under the [PolyForm Strict License with extra permissions](https://github.com/JayPrIO/groat-app/blob/main/LICENSE). In short:
+Groat Terminal is copyright © 2026 Jay Prajapati, under the [PolyForm Strict License with extra permissions](https://github.com/JayPrIO/groat-app/blob/main/LICENSE). In short:
 
 | You may | You may not |
 |---|---|

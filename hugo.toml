@@ -1,5 +1,5 @@
 baseURL = "https://groat.docs.jaypr.io/"
-title = "Groat Docs"
+title = "Groat Terminal Docs"
 locale = "en"
 disableKinds = ["taxonomy", "term"]
 enableGitInfo = true # real "last changed" dates for the sitemap and the feed
@@ -15,7 +15,7 @@ enableRobotsTXT = true
   baseName = "feed"
 
 [params]
-  description = "How to install and use Groat, a free market terminal for the Mac, and where its data comes from."
+  description = "How to install and use Groat Terminal, a free market terminal for the Mac, and where its data comes from."
   # Both hosts serve the same pages. Search engines are pointed at this one.
   canonical = "https://groat.docs.jaypr.io/"
   app = "https://github.com/JayPrIO/groat-app"
