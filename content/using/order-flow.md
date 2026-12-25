@@ -2,7 +2,7 @@
 title: Order flow
 code: FLOW
 description: Bitcoin's order book, large orders, funding rates and liquidations.
-weight: 3
+weight: 5
 ---
 {{< shot name="flow" alt="The Order flow page: a candle chart over a heatmap of waiting orders, with tables of walls, funding and liquidations." >}}
 

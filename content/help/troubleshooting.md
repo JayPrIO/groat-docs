@@ -24,7 +24,19 @@ The warning in the red bar names the source. Hover over it to see all of them.
 
 **No prices were found for a ticker.** Check the spelling against [how to write tickers](/start/commands#writing-tickers).
 
+**The economic calendar's source is busy.** It limits how often it can be read. Groat tries again by itself, waiting longer each time.
+
 **Finnhub or FRED: check the key.** Paste the key again, without spaces before or after it.
+
+## A price alert did not go off
+
+Work through these in order:
+
+1. Was Groat running and your Mac awake?
+2. Was the market open? Prices before the open and after the close do not count.
+3. Did it go off already? Look for it under **Everything flagged** on the [Alerts](/using/alerts) page. An alert works once, unless you ticked **Keep watching after it goes off**.
+4. Did you see nothing while you used another app? Check **System Settings > Notifications > Groat**.
+5. Was the move very short, or is the stock price up to 15 minutes late? See [When an alert cannot go off](/using/alerts#when-an-alert-cannot-go-off).
 
 ## Something is empty
 
@@ -34,7 +46,17 @@ The warning in the red bar names the source. Hover over it to see all of them.
 | Liquidations | None were reported recently |
 | How past lists did | A scanner list is scored after the next trading day |
 | Paper bot trades | It is waiting for a sharp dip, which can take weeks |
+| A widget | It says why. Often the ticker has none, such as dividends for a company that pays none |
+| Earnings calendar | No large company reports in the next five trading days. Its settings can include smaller ones |
 | RSI in the screener | It covers S&P 500 stocks only, after the scanner has run |
+
+## The dashboard
+
+**A widget cannot be moved or resized.** The layout is locked. Click the lock at the top right.
+
+**I removed something by accident.** Click the undo arrow at the top right. It works until you quit.
+
+**My dashboards are gone.** If their file could not be read, Groat starts a new one and keeps the old one as `dashboards-unreadable.json` in the [data folder](/data/privacy#where-data-is-kept). [Report it](https://github.com/JayPrIO/groat-app/issues) if this happens.
 
 ## AI reports
 

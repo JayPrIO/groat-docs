@@ -2,7 +2,7 @@
 title: Reports
 code: RPT
 description: AI-written stock reports in which the app checks every number against its source.
-weight: 11
+weight: 13
 ---
 You need to [choose an AI model](/start/ai-model) first.
 

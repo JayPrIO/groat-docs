@@ -2,7 +2,7 @@
 title: Research
 code: FA
 description: Company financials, margins, cash flow and valuation, side by side or in detail.
-weight: 8
+weight: 10
 ---
 {{< shot name="research" alt="The Research page comparing price, valuation, revenue, margins and cash flow for five companies." >}}
 

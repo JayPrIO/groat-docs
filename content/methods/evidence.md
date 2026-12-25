@@ -28,7 +28,7 @@ These are tested on your own Mac with current data, so the numbers change. See t
 - **[Strategy lab](/using/strategy-lab):** breakouts on five years of any symbol.
 - **[Backtests](/using/backtests):** three strategies in a professional engine.
 
-The [Bitcoin forecast](/methods/models#the-bitcoin-forecast) and the ratings in [reports](/using/reports) have no measured record in the app. Treat them as untested.
+The [Bitcoin forecast](/methods/models#the-bitcoin-forecast) and the ratings in [reports](/using/reports) have no measured record in the app. Neither do the Technicals and Seasonality [widgets](/using/widgets), which only describe the past. Treat them all as untested.
 
 ## How to read a test
 

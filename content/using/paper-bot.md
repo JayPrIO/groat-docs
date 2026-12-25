@@ -2,7 +2,7 @@
 title: Paper bot
 code: BOT
 description: A dip-buying bot that trades $5,000 of pretend money, with an honest two-year test beside it.
-weight: 5
+weight: 7
 ---
 {{< shot name="bot" alt="The Paper bot page with its pretend account, open positions and a two-year test." >}}
 

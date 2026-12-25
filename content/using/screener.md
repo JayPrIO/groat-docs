@@ -2,7 +2,7 @@
 title: Screener
 code: EQS
 description: A map of the S&P 500, and filters over about 4,700 US stocks.
-weight: 9
+weight: 11
 ---
 {{< shot name="screener" alt="A map of S&P 500 companies, sized by market value and coloured by today's change." >}}
 

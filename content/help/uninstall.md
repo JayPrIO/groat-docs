@@ -5,7 +5,7 @@ weight: 3
 ---
 ## Remove everything
 
-1. In Groat, go to **Settings > Delete all data** and confirm. This removes your saved keys, models, reports and history, then quits.
+1. In Groat, go to **Settings > Delete all data** and confirm. This removes your saved keys, models, reports, dashboards and history, then quits.
 2. Drag Groat from Applications to the Trash. If you used Homebrew, run this instead, with the name you installed:
 
 ```

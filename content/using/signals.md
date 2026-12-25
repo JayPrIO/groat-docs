@@ -2,7 +2,7 @@
 title: Signals
 code: SIG
 description: Three Bitcoin indicators and a score, shown next to how often they have been right.
-weight: 4
+weight: 6
 ---
 {{< shot name="signals" alt="The Signals page with a verdict, a volume hologram, a liquidity map, a trend band and a table of hit rates." >}}
 

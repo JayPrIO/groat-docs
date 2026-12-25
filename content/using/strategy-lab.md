@@ -2,7 +2,7 @@
 title: Strategy lab
 code: LAB
 description: Automatic trendlines and chart patterns, and a breakout test that is judged on data it has not seen.
-weight: 7
+weight: 9
 ---
 {{< shot name="lab" alt="The Strategy lab with a chart and trendlines, a list of pattern signals and a strategy test below." >}}
 

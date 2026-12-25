@@ -3,7 +3,7 @@ title: Groat Terminal
 ---
 # A market terminal for your Mac
 
-**Groat** stands for **G**raphs, **R**esearch, **O**rder-flow & **A**nalytics **T**erminal. It puts markets, charts, crypto order flow, stock research, backtests and AI-written stock reports in one free app. There is no account to create. It cannot place real orders.
+**Groat** stands for **G**raphs, **R**esearch, **O**rder-flow & **A**nalytics **T**erminal. It puts a dashboard you arrange yourself, charts, price alerts, crypto order flow, stock research, backtests and AI-written stock reports in one free app. There is no account to create. It cannot place real orders.
 
 <!--more-->
 
@@ -11,4 +11,4 @@ title: Groat Terminal
 - [Take the tour](/start/tour)
 {.go}
 
-{{< shot name="markets" alt="The Markets page: tables of world indices, stocks, crypto and currencies, a world map, a Bitcoin chart with simulated paths, and news headlines." >}}
+{{< shot name="dashboard" alt="A Groat dashboard: a watchlist, a price chart, a quote, price alerts, news, world indices, today's movers and more." >}}

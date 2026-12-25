@@ -8,16 +8,19 @@ weight: 1
 
 | Source | Used for |
 |---|---|
-| Yahoo Finance | Stock, index, currency and commodity prices, daily and hourly candles, four years of financials, analyst estimates, some headlines |
+| Yahoo Finance | Stock, index, currency and commodity prices, candles, four years of financials, some headlines. For widgets also company descriptions, analyst ratings, earnings, dividends, options, holders, fund holdings and similar companies |
 | SEC EDGAR | Ten years of annual figures and the latest filings. Only if you [add a contact](/data/keys) |
 | Finnhub | Real-time US stock prices. Only with your key |
 | FRED | The official US 10-year yield. Only with your key |
+| US Treasury | The yield curve |
+| Nasdaq | The earnings calendar and new listings |
+| Forex Factory | The economic calendar |
 
 ## Crypto
 
 | Source | Used for |
 |---|---|
-| Kraken | Live prices for four coins, the BTC order book and trades, BTC candles on Markets and Order flow |
+| Kraken | Live prices for four coins, the BTC order book and trades, BTC candles on Markets and Order flow, and order books and trades of other coins for widgets |
 | OKX | Candles for signals, the paper bot and backtests, hourly buying and selling, open interest |
 | OKX, Gate, Deribit, Kraken Futures | Funding, open interest and liquidations |
 | Hyperliquid | Funding and open interest |

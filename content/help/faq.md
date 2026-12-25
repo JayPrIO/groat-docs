@@ -42,7 +42,15 @@ You can read saved reports, research and backtests, and write nothing new. Price
 
 ### How do I add a price alert?
 
-You cannot, for now. As a workaround, save a [screen](/using/screener) that a stock will enter or leave when it moves the way you are waiting for.
+Press `⌘K` and type something like `NVDA ALRT 130`, or click the bell on a widget. It works while Groat is running. See [Price alerts](/using/alerts#price-alerts).
+
+### Can it follow my portfolio?
+
+Yes, if you type it in. The [portfolio widget](/using/widgets#the-portfolio) keeps it on your Mac. Groat cannot connect to a broker or a wallet.
+
+### What is missing compared with a professional terminal?
+
+Anything that needs paid data or a network of its own: live order books for stocks, bond and credit prices, supply chains, live TV and chat. Stock prices can also be up to 15 minutes late.
 
 ### Can I change the paper bot's rules?
 

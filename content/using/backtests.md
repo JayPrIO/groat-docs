@@ -2,7 +2,7 @@
 title: Backtests
 code: BT
 description: Test three Bitcoin strategies with QuantConnect's LEAN engine, running on your Mac.
-weight: 10
+weight: 12
 ---
 {{< shot name="backtests" alt="A finished backtest study comparing a strategy with holding Bitcoin, over two years and on six unseen months." >}}
 

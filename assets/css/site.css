@@ -42,7 +42,7 @@ code { font: .88em var(--mono); color: var(--gold); overflow-wrap: break-word; }
 pre { background: var(--panel); border: 1px solid var(--line); padding: 12px 14px; overflow-x: auto; margin: 0 0 18px; font-size: 14px; line-height: 1.55; } pre code { color: var(--white); font-size: inherit; overflow-wrap: normal; }
 .table { overflow-x: auto; margin: 0 0 22px; border: 1px solid var(--line); }
 table { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 1.45; } th { background: var(--head); color: var(--dim); font: 12.5px var(--mono); text-align: left; } th, td { padding: 8px 12px; border-bottom: 1px solid #1a1f20; vertical-align: top; } tr:last-child td { border-bottom: 0; }
-td:first-child { color: var(--white); } .right { text-align: right; font-variant-numeric: tabular-nums; }
+td:first-child { color: var(--white); } td code { white-space: nowrap; } .right { text-align: right; font-variant-numeric: tabular-nums; }
 .note { border: 1px solid #4a3a1c; background: #17120a; padding: 12px 16px; margin: 0 0 20px; color: #f2e2cb; } .note p:last-child { margin: 0; }
 .note.warning, .note.caution { border-color: #6b2a2a; background: #1d0c0c; }
 .shot { margin: 8px 0 26px; } .shot img { border: 1px solid var(--line); width: 100%; } .shot figcaption { font-size: 14px; color: var(--dim); margin-top: 6px; }

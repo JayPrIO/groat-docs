@@ -8,7 +8,7 @@ Add these under **Settings > Data keys**.
 
 ## Finnhub: real-time US stocks
 
-Without a key, US stock prices from Yahoo can be up to 15 minutes late. With one, the stocks on your watchlist are real time.
+Without a key, US stock prices from Yahoo can be up to 15 minutes late. With one, the stocks on your list in **Settings > Watchlists** are real time, also on your dashboard and for price alerts.
 
 1. Create a free account at [finnhub.io](https://finnhub.io) and copy the API key.
 2. Paste it next to **Finnhub** and click **Save**.

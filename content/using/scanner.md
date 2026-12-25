@@ -2,7 +2,7 @@
 title: Scanner
 code: SCAN
 description: A daily machine-learning ranking of the S&P 500, with the ten highest and ten lowest.
-weight: 6
+weight: 8
 ---
 {{< shot name="scanner" alt="The Scanner page with a top ten long list, a top ten short list and charts of the model's record." >}}
 

@@ -2,7 +2,7 @@
 title: Markets
 code: MKT
 description: World indices, your stocks, crypto, rates, currencies, news and a Bitcoin chart on one page.
-weight: 1
+weight: 3
 ---
 {{< shot name="markets" alt="The Markets page with index, stock and currency tables, a world map, a Bitcoin chart and headlines." >}}
 

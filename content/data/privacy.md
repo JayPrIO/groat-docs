@@ -10,7 +10,7 @@ Groat contains no analytics, tracking or crash reporting, and it does not check 
 
 | Who | Learns |
 |---|---|
-| Every source you use | Your internet address and what you asked for. Yahoo, for example, sees the tickers on your lists |
+| Every source you use | Your internet address and what you asked for. Yahoo, for example, sees the tickers on your lists, in your portfolio and in your price alerts, but not the amounts or levels |
 | sec.gov | The contact you typed, if you added one |
 | Finnhub, FRED | Your key, if you added one |
 | Your cloud AI service | The report's facts, headlines and debate, if you chose a cloud model |
@@ -27,7 +27,7 @@ API keys are stored in the macOS Keychain, never in a file. They can be read onl
 
 ## Where data is kept
 
-Everything else is in one folder:
+Everything else is in one folder, apart from the window's size and the converter's last amount, which macOS keeps with its own app preferences:
 
 ```
 ~/Library/Application Support/Groat
@@ -36,7 +36,10 @@ Everything else is in one folder:
 | Item | Contains |
 |---|---|
 | `settings.json` | Your options, watchlists and SEC contact |
-| `groat.sqlite` | Alerts, the recorded order book (14 days) and liquidations (30 days) |
+| `dashboards.json` | Your dashboards, including the text in notes |
+| `portfolio.json` | What you typed into the portfolio widget |
+| `price-alerts.json` | Your price alerts |
+| `groat.sqlite` | Everything flagged, the recorded order book (14 days) and liquidations (30 days) |
 | `bot.json` | The paper bot's account |
 | `models` | Downloaded AI models. By far the largest |
 | `reports`, `research`, `backtests`, `lab` | Saved results |
@@ -46,4 +49,4 @@ Open it from **Settings > Show data folder**. Quit the app before you copy or ch
 
 ## Delete it
 
-**Settings > Delete all data** removes the folder and your saved keys. To remove the app as well, see [Uninstall](/help/uninstall).
+**Settings > Delete all data** removes the folder, those preferences and your saved keys. To remove the app as well, see [Uninstall](/help/uninstall).
